@@ -1,0 +1,81 @@
+
+:root{
+    --font:#1a1a2e;
+    --carte:rgba(255,255,255,0.1);
+    --texte:#ffffff;
+    --accent:#e94560;
+    --border-radius: 10px;
+}
+
+
+body{
+    background: linear-gradient(135deg, #1a1a2e, #1a1a2e, #16213e, #0f3460);
+    min-width: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;  
+    font-family: 'Segoe UI',  sans-serif;
+    margin: 0;
+    color: var(--texte);
+
+
+}
+h1{
+    color: var(--texte);
+    font-size: 3em;
+    margin-bottom: 20px;
+    padding: 10px;
+    
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.recherche{
+    display: flex;
+    flex-direction:column ;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--accent);
+    padding: 10px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: none;
+    margin-top: 15px;
+
+
+}
+.champdesaisi{
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+}
+.resulta{
+    margin-top: 20px;
+    padding: 10px;
+    background-color: var(--carte);
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+    font-size: 1.2em;
+    color: white;}
+    .conteneur{
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;  
+    font-family: 'Segoe UI',  sans-serif;
+    margin: 0;
+    color: var(--texte);
+
+    }
+    
+    
+    
